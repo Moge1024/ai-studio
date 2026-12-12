@@ -1,4 +1,4 @@
-# 每日用量汇总（UTC 2026-12-11）
+# 每日用量汇总（UTC 2026-12-12）
 
 > 由 .github/workflows/daily-usage-summary.yml 每天自动生成；查不到的项如实写“未接入”，不编造数字。
 
@@ -19,4 +19,4 @@
 - supabase-keepalive：每天 UTC 01:00，见 Actions 页运行记录
 - cloady-keepalive：每天 UTC 01:30，见 Actions 页运行记录
 
-生成时间（UTC）：2026-12-11T17:36:59Z
+生成时间（UTC）：2026-12-12T16:29:04Z

@@ -19,8 +19,10 @@ jobs:
         run: |
           set -euo pipefail
           if [ -z "$CLOADY_APP_URL" ]; then
-            echo "::error::Missing CLOADY_APP_URL secret"
-            exit 1
+            # Cloady 应用尚未部署、无地址可 ping：跳过而不是报错，
+            # 免得每天一封失败邮件；部署后填了密钥即自动恢复保活。
+            echo "::notice::CLOADY_APP_URL not set yet (app not deployed); skipping keepalive."
+            exit 0
           fi
 
           echo "Pinging ${CLOADY_APP_URL}"
